@@ -1,6 +1,6 @@
 ---
 name: academic-anti-slop-audit
-description: Review an academic draft for unsupported claims, repetitive structure, and mismatches with the assignment.
+description: Review academic drafts against requirements and sources.
 ---
 
 # Academic draft review
@@ -8,7 +8,7 @@ description: Review an academic draft for unsupported claims, repetitive structu
 Use this skill after drafting and before presenting a deliverable for approval. Read the assignment requirements and the complete draft before proposing edits.
 
 1. Compare each required deliverable with what the draft actually contains. Identify missing analysis, evidence, or sections.
-2. Trace factual claims to the supplied data or source. Flag invented details, unsupported conclusions, and references that do not support the statement.
+2. Trace factual claims to the supplied data or source. Distinguish a claim contradicted by the source from a claim you cannot verify because the source is unavailable. For each material gap, give the draft location and identify the evidence needed to resolve it.
 3. Look for repeated paragraph structures, generic transitions, and summaries that add no analysis. Quote a short passage and describe the specific problem before proposing an edit.
 4. Preserve the author's argument, terminology, level of certainty, and citations. Do not invent evidence to fill a gap.
 5. Re-read the revised text against the assignment. Return findings by priority, with locations and outstanding questions. A stylistic pattern alone is insufficient evidence of authorship.
