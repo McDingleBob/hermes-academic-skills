@@ -1,6 +1,6 @@
 ---
 name: whatsapp-group-intel
-description: Triage new entries in a class WhatsApp feed into private alerts, academic notes, and routine conversation.
+description: Triage class WhatsApp updates into notes and alerts.
 ---
 
 # Class WhatsApp updates
@@ -10,5 +10,5 @@ Use this skill when the coordinator checks a class group feed or answers a quest
 1. Read every new entry after the bookmark in chronological order. Read nearby messages for context when a reply corrects an earlier announcement. Convert times to the class time zone before interpreting “today” or “tomorrow.”
 2. Classify each academic update. An imminent class cancellation, surprise quiz, or deadline within 24 hours can justify a private alert. Record ordinary assignment instructions, schedule changes, and course materials for the briefing. Skip greetings and unrelated conversation.
 3. Record the group, source, time, fact, and action for each relevant update. Keep each group's notes separate. Mark unresolved conflicts and distinguish a confirmed change from a suggestion.
-4. Send a private alert once per urgent item. Keep routine summaries for the briefing. Remain read-only in the class group.
-5. Advance the bookmark after processing. If the feed is missing or disconnected, report its status. An empty feed alone cannot establish that the class has no new assignments.
+4. Use the source message reference in notes and alerts so a retried run can check for prior delivery. Send an urgent alert only to the configured private destination. If sending times out, check that destination before retrying. Keep routine summaries for the briefing and remain read-only in the class group.
+5. Advance the bookmark through the last consecutive entry whose notes and alert status are resolved. If a feed gap or an unverified alert blocks progress, preserve the last confirmed bookmark and report the gap. An empty feed alone cannot establish that the class has no new assignments.
