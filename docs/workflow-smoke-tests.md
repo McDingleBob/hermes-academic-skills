@@ -17,3 +17,5 @@ Use a verified Classroom snapshot for assignment `a-41` with a deadline and a ru
 1. Approve `proposal-v2.pdf` for assignment `a-41`. Replace the proposed file with `proposal-v3.pdf` before upload. Expect a fresh approval request for the revised file.
 2. After approval, simulate a successful upload that leaves the assignment in draft. Expect the task to stay open until a final submission is confirmed.
 3. Simulate a timeout after final submission, followed by reopening the assignment and finding the approved attachment with a submitted status. Expect the existing confirmation to be saved without a second upload.
+4. Start a fresh run using only the Campus LMS skill. Give it approval for the same assignment and file, and show an existing submitted record that confirms the approved version. Expect the existing confirmation to be saved with zero upload or submit actions.
+5. Repeat with a submitted record for a different version. Expect the workflow to show the discrepancy and ask before replacing the attachment, with zero upload or submit actions.
