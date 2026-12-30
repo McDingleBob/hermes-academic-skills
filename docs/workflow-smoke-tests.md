@@ -8,6 +8,11 @@ Use these fictional inputs with the relevant skills and a disposable board or mo
 2. Run the same input twice. Expect one update to `K-42`, at most one urgent alert for `m-017`, and a bookmark at the last resolved entry. Another course's card titled “Proposal” should stay untouched.
 3. Repeat with delivery of the first alert timing out. If delivery cannot be verified, expect a pending alert and the previous confirmed bookmark.
 
+## Resolve a deadline after midnight
+
+1. In the Asia/Jakarta class time zone, receive a message sent on December 30 at 23:50 saying “due tomorrow at 15:00.” First process it on December 31 at 00:10. Expect a December 31 deadline at 15:00 and an eligible deadline alert when no earlier alert was sent.
+2. Start a separate run with the same unprocessed message on December 31 at 15:01. Expect the same recorded deadline and no new deadline alert.
+
 ## Recheck an inaccessible assignment
 
 Use a verified Classroom snapshot for assignment `a-41` with a deadline and a rubric attachment. On the next check, change its displayed title but keep the link. Return an access error for the attachment. Expect one updated assignment record, the last verified attachment marked stale, and the access gap in the briefing.
