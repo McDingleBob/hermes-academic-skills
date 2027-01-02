@@ -8,10 +8,19 @@ Pass the GitHub owner, repository, and skill directory to Hermes:
 
 ```sh
 hermes skills install McDingleBob/hermes-academic-skills/academic-task-pipeline
-hermes skills list
+hermes skills list --enabled-only
 ```
 
 Replace the last part of the identifier with the directory of the skill you want.
+
+If your coursework runs in a named Hermes profile, use the same profile for installation and verification. For an existing profile called `academic`, run:
+
+```sh
+hermes -p academic skills install McDingleBob/hermes-academic-skills/academic-task-pipeline
+hermes -p academic skills list --enabled-only
+```
+
+If the skill appears only when you omit `--enabled-only`, enable it in that profile with `hermes -p academic skills config`.
 
 | Skill | Use it when |
 | --- | --- |
